@@ -1,0 +1,178 @@
+
+/* ========= GLOBAL ========= */
+body, html {
+  font-family: 'Poppins', sans-serif;
+  background: #ffffff !important;
+  color: #000000 !important;
+  min-height: 100vh;
+}
+
+/* ========= NAVBAR ========= */
+.main-nav {
+  background: #ffffff !important;
+  border-bottom: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.navbar-brand {
+  color: #000000 !important;
+  font-weight: 700;
+}
+
+.nav-link {
+  color: #000000 !important;
+}
+.nav-link:hover {
+  color: #aa0000 !important;
+  text-decoration: underline;
+}
+
+/* ========= CARDS ========= */
+.card {
+  border-radius: 18px;
+  background: #ffffff !important;
+  border: 1px solid #ddd !important;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.06);
+  overflow: hidden;
+}
+
+.card-title,
+h1, h2, h3, h4, h5, h6 {
+  color: #000000 !important;
+}
+
+/* ========= BUTTONS ========= */
+.btn-primary {
+  background: #ff0000 !important;
+  border: 1px solid #ff0000 !important;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: #cc0000 !important;
+  color: #ffffff !important;
+}
+
+.btn-outline-light {
+  border: 1px solid #ff0000 !important;
+  color: #ff0000 !important;
+  background: #ffffff !important;
+}
+
+.btn-outline-light:hover {
+  background: #ff0000 !important;
+  color: #ffffff !important;
+}
+
+/* ========= TABLES ========= */
+table,
+table tbody,
+table tr,
+table td,
+table th {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border-color: #ddd !important;
+}
+
+.table-dark {
+  background: #ffffff !important;
+  color: #000000 !important;
+}
+
+/* ========= BADGES ========= */
+.badge,
+.bg-warning,
+.bg-success,
+.bg-danger,
+.bg-info,
+.bg-primary {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border: 1px solid #000000 !important;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  border-radius: 999px;
+}
+
+/* ========= LINKS ========= */
+a {
+  color: #000000 !important;
+}
+a:hover {
+  color: #ff0000 !important;
+  text-decoration: underline;
+}
+/* ===== PREMIUM LOGIN CARD UI ===== */
+
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff !important;
+  padding: 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 32px 26px;
+  border: 1px solid #ffcccc;
+  box-shadow: 0 4px 25px rgba(255, 0, 0, 0.12);
+}
+
+.login-card h2 {
+  font-weight: 700;
+  color: #cc0000;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-card label {
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: #000;
+}
+
+.login-card input {
+  height: 45px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.login-card input:focus {
+  border-color: #cc0000;
+  box-shadow: 0 0 5px rgba(255, 0, 0, 0.4);
+}
+
+.login-card button {
+  height: 45px;
+  border-radius: 10px;
+  background: #ff0000;
+  border: none;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.login-card button:hover {
+  background: #cc0000;
+}
+
+.login-card .extra-links {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.login-card a {
+  color: #ff0000;
+  text-decoration: none;
+}
+.login-card a:hover {
+  text-decoration: underline;
+}
